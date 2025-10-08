@@ -46,8 +46,11 @@ class MainActivity : AppCompatActivity() {
 
         // Handle logout button
         logout.setOnClickListener {
-            // TODO: Add logout logic (clear session, navigate to login screen, etc.)
-            drawerLayout.closeDrawers()
+            val dialog = LogoutDialogFragment {
+                // TODO: Add your logout logic here (e.g., clear session or go to login screen)
+                drawerLayout.closeDrawers()
+            }
+            dialog.show(supportFragmentManager, "LogoutDialog")
         }
     }
 

@@ -1,16 +1,29 @@
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
     <group android:checkableBehavior="single">
+        <!-- Correct ID for "About Us" -->
         <item
             android:id="@+id/nav_about"
             android:icon="@drawable/ic_info"
             android:title="About Us" />
 
+        <!-- Correct ID for "FAQs" -->
         <item
             android:id="@+id/nav_faqs"
             android:icon="@drawable/ic_help"
             android:title="FAQs" />
+
+        <!-- ADDED "Contact Us" ITEM (assuming you have a ContactUsActivity) -->
+        <item
+            android:id="@+id/nav_contact"
+            android:icon="@drawable/ic_email"
+            android:title="Contact Us" />
     </group>
 
+    <!-- This item is outside the group because it's a one-off action -->
     <item
         android:id="@+id/nav_logout"
         android:icon="@drawable/ic_logout"
